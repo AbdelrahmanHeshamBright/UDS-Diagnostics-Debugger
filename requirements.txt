@@ -1,0 +1,17 @@
+Required Installations:-
+
+    - Python 3.10 or newer (3.12 Recommended)
+    - Git
+    - VS Code
+
+Required Libraries:-
+
+    - PySide6                               [pip install PySide6]
+    - python-can                            [pip install python-can msgpack]
+    - can-isotp                             [pip install can-isotp]
+    - udsoncan                              [pip install udsoncan]
+    - cantools                              [pip install cantools]
+    - PyYAML, Jinja2                        [pip install PyYAML Jinja2]
+    - pytest, pytest-cov, pytest-qt         [pip install pytest pytest-cov pytest-qt]
+    - black, ruff                           [pip install black ruff]
+    - pyqtgraph                             [pip install pyqtgraph]
